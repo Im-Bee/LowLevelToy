@@ -1,8 +1,8 @@
 # Bee3
 
 Small engine like pack of dynamic libraries. 
-Built from ground up with minmal use of standard library headers, mainly focusing on use of operating system headers.
-Still linux and windows compatible.
+Built from ground up with minimal use of standard library headers, mainly focusing on use of operating system headers.
+Still Linux and windows compatible.
 
 ### Pretty much, heavy work in progress.
 
@@ -10,8 +10,8 @@ Still linux and windows compatible.
 
 Main goal of this project is a playground for learning and experimenting with new ideas.
 I really want to avoid use of standard libraries like thread, string etc and use system implementations instead.
-In future this code might be a good fundaiton for a real application or cool indie game.
-It's a hobby project that I work on during my available free time.
+In future this code might be a good foundation for a real application or cool indie game.
+It's a hobby project that I worked on during my available free time.
 
 ## Build
 
@@ -30,7 +30,7 @@ To compile a project from Projects directory:
 ./Build.sh `PROJECT_NAME`
 ```
 
-To complie a project from custom directory:
+To compile a project from custom directory:
 ```
 ./Build.sh --customtargetpath ./../MyProjects `PROJECT_NAME`
 ```
